@@ -52,6 +52,5 @@ overrides:
   '@humanfs/node': 0.16.8
   colord: 2.14.1
   baseline-browser-mapping: 2.11.46
-  zod: 4.6.7
   # Nano ID 5.1.16 includes the zero-size and negative-size infinite-loop fixes.
   nanoid: 5.1.16
