@@ -1,6 +1,8 @@
 packages:
   - packages/*
 
+# Security: do not set `userAgent` with `${VAR}` env placeholders — GHSA-288g-9q44-phgg (fixed in pnpm >=11.28.0).
+
 # Supply-chain protection - minimumReleaseAge is 7 days (10080 min), stricter than pnpm 11 default of 1 day.
 # https://pnpm.io/blog/releases/11.0
 # https://socket.dev/blog/pnpm-11-adds-new-supply-chain-protection-defaults
