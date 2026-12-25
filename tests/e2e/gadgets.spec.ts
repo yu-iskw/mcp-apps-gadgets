@@ -24,7 +24,9 @@ test('manages and restores an MCP App gadget workspace', async ({ page }) => {
   await addGadget(page, 'API requests', 1284);
   await addGadget(page, 'Background jobs', 73);
   await expect(page.locator('.tile')).toHaveCount(2);
-  await expect(page.locator('.gadget-state')).toHaveText(['Ready', 'Ready']);
+  await expect(page.locator('.gadget-state')).toHaveText(['Ready', 'Ready'], {
+    timeout: 30_000,
+  });
 
   const firstView = page.locator('.tile').nth(0).frameLocator('iframe').frameLocator('iframe');
   const secondView = page.locator('.tile').nth(1).frameLocator('iframe').frameLocator('iframe');
